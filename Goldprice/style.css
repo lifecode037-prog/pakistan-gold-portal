@@ -1,0 +1,59 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* 2. Header Container - Aligns Logo (Left) and Nav (Right) */
+.main-header {
+    background-color: #001529; /* Dark Blue/Black */
+    display: flex;             /* The Magic: Puts Logo and Nav in a row */
+    justify-content: space-between; /* Pushes them to opposite sides */
+    align-items: center;       /* Centers them vertically */
+    height:70px;
+    padding: 0 40px;
+    color: white;
+    margin-left: 0px;
+}
+
+/* 3. Logo Styling */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-circle {
+    background-color: #eab308; /* Yellow Gold */
+    color: black;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.logo-text {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* 4. Navigation Styling - This turns links from vertical to horizontal */
+.nav-bar {
+    display: flex;   /* Puts the links (gold 1, gold 2...) in a row */
+    gap: 25px;       /* Adds space between the links */
+}
+
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-bar a:hover {
+    color: #eab308; /* Hover effect */
+}
